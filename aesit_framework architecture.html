@@ -158,6 +158,9 @@
   /* Loop */
   .loop-wrap { position: relative; width: 100%; max-width: 620px; margin: 0 auto; }
   .loop-wrap svg { width: 100%; height: auto; display: block; }
+  a.loop-graphic { display: block; }
+  a.loop-graphic:hover,
+  a.loop-graphic:focus-visible { box-shadow: none; filter: drop-shadow(0 0 14px var(--teal-glow)); }
   .loop-link {
     position: absolute;
     transform: translate(-50%, -50%);
@@ -311,7 +314,8 @@
       </div>
 
       <div class="loop-wrap">
-        <svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg" aria-label="Infinity loop">
+        <a class="topic loop-graphic" href="https://ef591339-f29b-4b1e-894f-cc3a5b2a8e26.reamaze.com/kb/cre-lifecycle-intelligence-5c32c62e4a53d090/the-lemniscate-a-symbol-of-continuity-in-the-aesit-ecosystem" target="_blank" rel="noopener" aria-label="The lemniscate: a symbol of continuity in the AESIT ecosystem">
+        <svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <defs>
             <linearGradient id="loopGrad" x1="0%" y1="0%" x2="100%" y2="0%">
               <stop offset="0%" stop-color="#3a9bd9"/>
@@ -326,6 +330,7 @@
           <path d="M300,150 C250,55 40,55 40,150 C40,245 250,245 300,150 C350,55 560,55 560,150 C560,245 350,245 300,150 Z"
                 fill="none" stroke="url(#loopGrad)" stroke-width="14" stroke-linecap="round" filter="url(#glow)" opacity="0.9"/>
         </svg>
+        </a>
 
         <a class="topic loop-link" href="https://ef591339-f29b-4b1e-894f-cc3a5b2a8e26.reamaze.com/kb/cre-lifecycle-intelligence-5c32c62e4a53d090/form-flow-and-fortitude" target="_blank" rel="noopener" style="left:24%; top:50%;">
           <div class="loop-label">
